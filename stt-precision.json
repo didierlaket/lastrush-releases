@@ -1,0 +1,391 @@
+{
+ "source": "Artificial Analysis",
+ "url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
+ "models": [
+  {
+   "name": "Amazon Transcribe",
+   "creator": "Amazon",
+   "wer": 4.12
+  },
+  {
+   "name": "AssemblyAI-STT-3.7",
+   "creator": "AssemblyAI",
+   "wer": 2.51
+  },
+  {
+   "name": "Azure AI Speech LLM 11-2026",
+   "creator": "Microsoft",
+   "wer": 2.65
+  },
+  {
+   "name": "Canary Qwen 2.5B, NVIDIA",
+   "creator": "NVIDIA",
+   "wer": 4.27
+  },
+  {
+   "name": "Chirp 2, Google",
+   "creator": "Google",
+   "wer": 5.76
+  },
+  {
+   "name": "Chirp 3, Google",
+   "creator": "Google",
+   "wer": 4.32
+  },
+  {
+   "name": "Cloud Speech-To-Text (Chirp), Google",
+   "creator": "Google",
+   "wer": 31.21
+  },
+  {
+   "name": "Cohere Transcribe",
+   "creator": "Cohere",
+   "wer": 4.57
+  },
+  {
+   "name": "Conv 2.0",
+   "creator": "Lokutor",
+   "wer": 7.49
+  },
+  {
+   "name": "Fun-Realtime-ASR-preview",
+   "creator": "Alibaba",
+   "wer": 1.73
+  },
+  {
+   "name": "Gemini 2.5 Flash, Google",
+   "creator": "Google",
+   "wer": 5.14
+  },
+  {
+   "name": "Gemini 2.5 Lite, Google",
+   "creator": "Google",
+   "wer": 5.17
+  },
+  {
+   "name": "Gemini 2.5 Pro, Google",
+   "creator": "Google",
+   "wer": 2.86
+  },
+  {
+   "name": "Gemini 3 Flash (High), Google",
+   "creator": "Google",
+   "wer": 2.93
+  },
+  {
+   "name": "Gemini 3.1 Flash-Lite Preview (Minimal)",
+   "creator": "Google",
+   "wer": 3.43
+  },
+  {
+   "name": "Gemini 3.1 Pro Preview (High)",
+   "creator": "Google",
+   "wer": 2.82
+  },
+  {
+   "name": "Gemini 3.1 Pro Preview (Low)",
+   "creator": "Google",
+   "wer": 3.58
+  },
+  {
+   "name": "Gemini 3.5 Transcribe",
+   "creator": "Google",
+   "wer": 2.6
+  },
+  {
+   "name": "Gemini Transcribe 1",
+   "creator": "Google",
+   "wer": 2.18
+  },
+  {
+   "name": "Gemma 4 12B, Google",
+   "creator": "Google",
+   "wer": 8.77
+  },
+  {
+   "name": "GPT Transcribe, OpenAI",
+   "creator": "OpenAI",
+   "wer": 3.31
+  },
+  {
+   "name": "GPT-4o Mini Transcribe, OpenAI",
+   "creator": "OpenAI",
+   "wer": 4.47
+  },
+  {
+   "name": "GPT-4o Transcribe, OpenAI",
+   "creator": "OpenAI",
+   "wer": 3.96
+  },
+  {
+   "name": "Gradium Speech-to-Text",
+   "creator": "Gradium",
+   "wer": 6.79
+  },
+  {
+   "name": "Grok Voice Transcribe 2.0",
+   "creator": "SpaceXAI",
+   "wer": 2.29
+  },
+  {
+   "name": "Inkling (256K), Thinking Machines",
+   "creator": "Thinking Machines",
+   "wer": 3.47
+  },
+  {
+   "name": "Inworld STT 1",
+   "creator": "Inworld",
+   "wer": 3.93
+  },
+  {
+   "name": "MAI-Transcribe-1.5",
+   "creator": "Microsoft AI",
+   "wer": 2.38
+  },
+  {
+   "name": "MAI-Transcribe-2",
+   "creator": "Microsoft AI",
+   "wer": 2.04
+  },
+  {
+   "name": "MAI-Transcribe-2.5",
+   "creator": "Microsoft AI",
+   "wer": 1.95
+  },
+  {
+   "name": "Melia",
+   "creator": "Speechmatics",
+   "wer": 4.87
+  },
+  {
+   "name": "Modulate STT Batch English VFast",
+   "creator": "Modulate",
+   "wer": 4.23
+  },
+  {
+   "name": "Nemotron 3.5 Transcribe",
+   "creator": "NVIDIA",
+   "wer": 2.81
+  },
+  {
+   "name": "Nova 2 Pro, Amazon",
+   "creator": "Amazon",
+   "wer": 4.86
+  },
+  {
+   "name": "Nova-3, Deepgram",
+   "creator": "Deepgram",
+   "wer": 5.18
+  },
+  {
+   "name": "Parakeet RNNT 1.1B, NVIDIA",
+   "creator": "NVIDIA",
+   "wer": 5.42
+  },
+  {
+   "name": "Parakeet TDT 0.6B V2, NVIDIA",
+   "creator": "NVIDIA",
+   "wer": 6.43
+  },
+  {
+   "name": "Parakeet TDT 0.6B V3, NVIDIA",
+   "creator": "NVIDIA",
+   "wer": 4.55
+  },
+  {
+   "name": "Qwen3 ASR Flash, Alibaba",
+   "creator": "Alibaba",
+   "wer": 4.09
+  },
+  {
+   "name": "Qwen3 Omni, Alibaba",
+   "creator": "Alibaba",
+   "wer": 10.57
+  },
+  {
+   "name": "Qwen3.5 Omni Flash",
+   "creator": "Alibaba",
+   "wer": 13.52
+  },
+  {
+   "name": "Qwen3.5 Omni Plus",
+   "creator": "Alibaba",
+   "wer": 3.55
+  },
+  {
+   "name": "Raon Speech",
+   "creator": "Krafton",
+   "wer": 5.96
+  },
+  {
+   "name": "Resonant-1",
+   "creator": "Reson8",
+   "wer": 3.39
+  },
+  {
+   "name": "Rev AI",
+   "creator": "Rev AI",
+   "wer": 5.92
+  },
+  {
+   "name": "Rime STT",
+   "creator": "Rime",
+   "wer": 4.58
+  },
+  {
+   "name": "Rumble-2",
+   "creator": "Reson8",
+   "wer": 2.68
+  },
+  {
+   "name": "Scribe v2, ElevenLabs",
+   "creator": "ElevenLabs",
+   "wer": 2.18
+  },
+  {
+   "name": "Scribe v3, ElevenLabs",
+   "creator": "ElevenLabs",
+   "wer": 1.95
+  },
+  {
+   "name": "Smallest AI Pulse",
+   "creator": "Smallest.ai",
+   "wer": 3.33
+  },
+  {
+   "name": "Smallest AI Pulse Pro",
+   "creator": "Smallest.ai",
+   "wer": 3.41
+  },
+  {
+   "name": "Solaria-1, Gladia",
+   "creator": "Gladia",
+   "wer": 4.07
+  },
+  {
+   "name": "Solaria-3, Gladia",
+   "creator": "Gladia",
+   "wer": 3.23
+  },
+  {
+   "name": "Soniox v5 Async",
+   "creator": "Soniox",
+   "wer": 3.81
+  },
+  {
+   "name": "Soniox v6 Async",
+   "creator": "Soniox",
+   "wer": 2.96
+  },
+  {
+   "name": "SOV-Transcribe-1, Salesforce",
+   "creator": "Salesforce",
+   "wer": 2.28
+  },
+  {
+   "name": "Speechmatics Enhanced",
+   "creator": "Speechmatics",
+   "wer": 4.05
+  },
+  {
+   "name": "Speechmatics Standard",
+   "creator": "Speechmatics",
+   "wer": 5.12
+  },
+  {
+   "name": "StepAudio 2.5 ASR, StepFun",
+   "creator": "StepFun",
+   "wer": 4.67
+  },
+  {
+   "name": "StepAudio 3 ASR",
+   "creator": "StepFun",
+   "wer": 2.5
+  },
+  {
+   "name": "Universal-3 Pro, AssemblyAI",
+   "creator": "AssemblyAI",
+   "wer": 3.12
+  },
+  {
+   "name": "Universal-3.5 Pro, AssemblyAI",
+   "creator": "AssemblyAI",
+   "wer": 2.99
+  },
+  {
+   "name": "Universal, AssemblyAI",
+   "creator": "AssemblyAI",
+   "wer": 3.82
+  },
+  {
+   "name": "Voxtral Mini Transcribe 2, Mistral",
+   "creator": "Mistral",
+   "wer": 3.59
+  },
+  {
+   "name": "Voxtral Mini Transcribe 3",
+   "creator": "Mistral",
+   "wer": 2.22
+  },
+  {
+   "name": "Voxtral Mini Transcribe, Mistral",
+   "creator": "Mistral",
+   "wer": 3.84
+  },
+  {
+   "name": "Voxtral Small Transcribe 3",
+   "creator": "Mistral",
+   "wer": 2.09
+  },
+  {
+   "name": "Voxtral Small, Mistral",
+   "creator": "Mistral",
+   "wer": 2.77
+  },
+  {
+   "name": "Whisper Large v2, OpenAI",
+   "creator": "OpenAI",
+   "wer": 4.06
+  },
+  {
+   "name": "Whisper Large v3 Turbo, OpenAI",
+   "creator": "OpenAI",
+   "wer": 4.62
+  },
+  {
+   "name": "Whisper Large v3, OpenAI",
+   "creator": "OpenAI",
+   "wer": 4.07
+  },
+  {
+   "name": "WhisperX",
+   "creator": "OpenAI",
+   "wer": 4.11
+  },
+  {
+   "name": "Xing-Audio4.0-ASR-Preview",
+   "creator": "China Telecom AI",
+   "wer": 2
+  },
+  {
+   "name": "Yoob ASR Pro v1",
+   "creator": "Yoob",
+   "wer": 3.04
+  },
+  {
+   "name": "Yoob ASR Turbo v1",
+   "creator": "Yoob",
+   "wer": 4.13
+  },
+  {
+   "name": "Zoom Scribe V2 Pro",
+   "creator": "Zoom",
+   "wer": 2.75
+  },
+  {
+   "name": "Zoom Scribe V2.1 Pro",
+   "creator": "Zoom",
+   "wer": 2.06
+  }
+ ]
+}
