@@ -133,6 +133,21 @@
    "wer": 4.8
   },
   {
+   "name": "Mistral Voxtral Mini Transcribe 3.1",
+   "creator": "Mistral",
+   "wer": 1.98
+  },
+  {
+   "name": "Mistral Voxtral Small",
+   "creator": "Mistral",
+   "wer": 2.69
+  },
+  {
+   "name": "Mistral Voxtral Small Transcribe 3.1",
+   "creator": "Mistral",
+   "wer": 1.96
+  },
+  {
    "name": "Modulate STT Batch English VFast",
    "creator": "Modulate",
    "wer": 4.2
@@ -278,24 +293,9 @@
    "wer": 3.76
   },
   {
-   "name": "Voxtral Mini Transcribe 3",
-   "creator": "Mistral",
-   "wer": 2
-  },
-  {
    "name": "Voxtral Mini Transcribe, Mistral",
    "creator": "Mistral",
    "wer": 3.69
-  },
-  {
-   "name": "Voxtral Small Transcribe 3",
-   "creator": "Mistral",
-   "wer": 1.93
-  },
-  {
-   "name": "Voxtral Small, Mistral",
-   "creator": "Mistral",
-   "wer": 2.69
   },
   {
    "name": "Whisper Large v2, OpenAI",
