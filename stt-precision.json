@@ -165,7 +165,7 @@
   {
    "name": "Nova-3, Deepgram",
    "creator": "Deepgram",
-   "wer": 5.1
+   "wer": 3.31
   },
   {
    "name": "Parakeet RNNT 1.1B, NVIDIA",
