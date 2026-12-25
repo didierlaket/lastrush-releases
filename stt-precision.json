@@ -238,6 +238,11 @@
    "wer": 1.87
   },
   {
+   "name": "Seed ASR 2.5",
+   "creator": "ByteDance Seed",
+   "wer": 1.59
+  },
+  {
    "name": "Smallest AI Pulse",
    "creator": "Smallest.ai",
    "wer": 3.28
